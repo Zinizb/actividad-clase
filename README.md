@@ -1,1 +1,2 @@
-# actividad-clase
+# Ejemplo de la clase de hoy
+
